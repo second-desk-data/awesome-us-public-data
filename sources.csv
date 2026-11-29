@@ -1,0 +1,77 @@
+name,category,state,url,notes
+Alabama business entity search,State business entity search,AL,https://www.sos.alabama.gov/,Official state portal
+Alaska business entity search,State business entity search,AK,https://www.commerce.alaska.gov/,Official state portal
+Arizona business entity search,State business entity search,AZ,https://arizonabusinesscenter.azcc.gov/,Official state portal
+Arkansas business entity search,State business entity search,AR,https://sos-corp-search.ark.org/,Official state portal
+California business entity search,State business entity search,CA,https://bizfileonline.sos.ca.gov/,Official state portal
+Colorado business entity search,State business entity search,CO,https://www.sos.state.co.us/,Official state portal
+Connecticut business entity search,State business entity search,CT,https://service.ct.gov/,Official state portal
+Delaware business entity search,State business entity search,DE,https://icis.corp.delaware.gov/,Official state portal
+Florida business entity search,State business entity search,FL,https://search.sunbiz.org/,Official state portal
+Georgia business entity search,State business entity search,GA,https://ecorp.sos.ga.gov/,Official state portal
+Hawaii business entity search,State business entity search,HI,https://hbe.ehawaii.gov/,Official state portal
+Idaho business entity search,State business entity search,ID,https://sosbiz.idaho.gov/,Official state portal
+Illinois business entity search,State business entity search,IL,https://apps.ilsos.gov/,Official state portal
+Indiana business entity search,State business entity search,IN,https://bsd.sos.in.gov/,Official state portal
+Iowa business entity search,State business entity search,IA,https://sos.iowa.gov/,Official state portal
+Kansas business entity search,State business entity search,KS,https://www.sos.ks.gov/,Official state portal
+Kentucky business entity search,State business entity search,KY,https://sosbes.sos.ky.gov/,Official state portal
+Louisiana business entity search,State business entity search,LA,https://coraweb.sos.la.gov/,Official state portal
+Maine business entity search,State business entity search,ME,https://apps3.web.maine.gov/,Official state portal
+Maryland business entity search,State business entity search,MD,https://egov.maryland.gov/,Official state portal
+Massachusetts business entity search,State business entity search,MA,https://corp.sec.state.ma.us/,Official state portal
+Michigan business entity search,State business entity search,MI,https://mibusinessregistry.lara.state.mi.us/,Official state portal
+Minnesota business entity search,State business entity search,MN,https://mblsportal.sos.state.mn.us/,Official state portal
+Mississippi business entity search,State business entity search,MS,https://corp.sos.ms.gov/,Official state portal
+Missouri business entity search,State business entity search,MO,https://bsd.sos.mo.gov/,Official state portal
+Montana business entity search,State business entity search,MT,https://biz.sosmt.gov/,Official state portal
+Nebraska business entity search,State business entity search,NE,https://www.nebraska.gov/,Official state portal
+Nevada business entity search,State business entity search,NV,https://esos.nv.gov/,Official state portal
+New Hampshire business entity search,State business entity search,NH,https://quickstart.sos.nh.gov/,Official state portal
+New Jersey business entity search,State business entity search,NJ,https://www.njportal.com/,Official state portal
+New Mexico business entity search,State business entity search,NM,https://enterprise.sos.nm.gov/,Official state portal
+New York business entity search,State business entity search,NY,https://apps.dos.ny.gov/,Official state portal
+North Carolina business entity search,State business entity search,NC,https://www.sosnc.gov/,Official state portal
+North Dakota business entity search,State business entity search,ND,https://firststop.sos.nd.gov/,Official state portal
+Ohio business entity search,State business entity search,OH,https://businesssearch.ohiosos.gov/,Official state portal
+Oklahoma business entity search,State business entity search,OK,https://www.sos.ok.gov/,Official state portal
+Oregon business entity search,State business entity search,OR,https://egov.sos.state.or.us/,Official state portal
+Pennsylvania business entity search,State business entity search,PA,https://file.dos.pa.gov/,Official state portal
+Rhode Island business entity search,State business entity search,RI,https://business.sos.ri.gov/,Official state portal
+South Carolina business entity search,State business entity search,SC,https://businessfilings.sc.gov/,Official state portal
+South Dakota business entity search,State business entity search,SD,https://sosenterprise.sd.gov/,Official state portal
+Tennessee business entity search,State business entity search,TN,https://tncab.tnsos.gov/,Official state portal
+Texas business entity search,State business entity search,TX,https://mycpa.cpa.state.tx.us/,Official state portal
+Utah business entity search,State business entity search,UT,https://businessregistration.utah.gov/,Official state portal
+Vermont business entity search,State business entity search,VT,https://bizfilings.vermont.gov/,Official state portal
+Virginia business entity search,State business entity search,VA,https://cis.scc.virginia.gov/,Official state portal
+Washington business entity search,State business entity search,WA,https://ccfs.sos.wa.gov/,Official state portal
+West Virginia business entity search,State business entity search,WV,https://apps.wv.gov/,Official state portal
+Wisconsin business entity search,State business entity search,WI,https://apps.dfi.wi.gov/,Official state portal
+Wyoming business entity search,State business entity search,WY,https://wyobiz.wyo.gov/,Official state portal
+US Department of Labor WARN page,Federal,,https://www.dol.gov/agencies/eta/layoffs/warn,Explains the federal WARN Act. Notices themselves are filed with states.
+Alabama WARN list,State WARN notices,AL,https://workforce.alabama.gov/warn-list/,State published WARN notice list.
+California WARN notices,State WARN notices,CA,https://edd.ca.gov/en/Jobs_and_Training/Layoff_Services_WARN,"State published WARN notice list, with downloadable reports."
+Florida WARN list,State WARN notices,FL,https://reactwarn.floridajobs.org/WarnList/Records?year=2026,Year in the link changes. Pick the current year.
+Georgia WARN notices,State WARN notices,GA,https://www.tcsg.edu/warn-public-view/,State published WARN notice list.
+Hawaii WARN updates,State WARN notices,HI,https://labor.hawaii.gov/wdc/real-time-warn-updates/,State published WARN updates.
+Illinois WARN notices,State WARN notices,IL,https://dceo.illinois.gov/workforcedevelopment/warn.html,State published WARN notice list.
+New York WARN dashboard,State WARN notices,NY,https://dol.ny.gov/warn-dashboard,State published WARN dashboard.
+Ohio WARN notices,State WARN notices,OH,https://jfs.ohio.gov/warn/2026.stm,Year in the link changes. Pick the current year.
+Texas WARN notices,State WARN notices,TX,https://www.twc.texas.gov/data-reports/warn-notice,State published WARN notice data.
+Virginia WARN notices,State WARN notices,VA,https://www.vec.virginia.gov/warn-notices,State published WARN notice list.
+Washington WARN database,State WARN notices,WA,https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database,Searchable state WARN database.
+West Virginia WARN listing,State WARN notices,WV,https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/,State published WARN listing.
+FBI Vault,FOIA reading rooms,,https://vault.fbi.gov/,FBI electronic reading room.
+CIA Reading Room,FOIA reading rooms,,https://www.cia.gov/readingroom/,Includes the CREST declassified archive.
+NSA FOIA,FOIA reading rooms,,https://www.nsa.gov/About/FOIA/,NSA FOIA office and declassified releases.
+National Archives,FOIA reading rooms,,https://www.archives.gov/,NARA catalog and research rooms.
+NARA JFK Assassination Records,FOIA reading rooms,,https://www.archives.gov/research/jfk,A single topic collection inside NARA.
+FOIA.gov,FOIA reading rooms,,https://www.foia.gov/,Government wide FOIA portal run by the Department of Justice.
+Data.gov,Federal data portals,,https://data.gov/,The federal open data catalog.
+GovInfo,Federal data portals,,https://www.govinfo.gov/,Official federal publications from the Government Publishing Office.
+CourtListener,Federal data portals,,https://www.courtlistener.com/,"Run by the Free Law Project. Not a government site, listed because it is the free public front end to federal court records."
+SEC EDGAR,Federal data portals,,https://www.sec.gov/edgar,Public company filings.
+Federal Register,Federal data portals,,https://www.federalregister.gov/,Daily journal of federal rules and notices.
+SAM.gov,Federal data portals,,https://sam.gov/,Federal contractor and entity registry.
+PACER,Federal data portals,,https://pacer.uscourts.gov/,Official federal court records. Fees apply for most documents.
